@@ -41,8 +41,8 @@ modules:
     sources:
       - type: archive
         dest-filename: megabasterd.tar.gz
-        url: https://api.github.com/repos/tonikelope/megabasterd/tarball/v8.61
-        sha256: 050cd70a050690f958e5b5a908f9e3a6be179af5385bb4175f07a81fb6c298d1
+        url: https://api.github.com/repos/tonikelope/megabasterd/tarball/1.0.19
+        sha256: a2f0029362c5efb092c10f93e8ad1f7e0f7445e220c9c4c7f33beb75e515241c
         x-checker-data:
           type: json
           url: https://api.github.com/repos/tonikelope/megabasterd/releases/latest
