@@ -27,14 +27,6 @@
   url: https://repo.maven.apache.org/maven2/commons-cli/commons-cli/1.1/commons-cli-1.1.pom
   sha256: a9c281a6ce06276f6fb3e93944532c81a3a6657d1ca1a8cd7161064e097c7c45
 - type: file
-  dest: .m2/repository/commons-codec/commons-codec/1.16.1
-  url: https://repo.maven.apache.org/maven2/commons-codec/commons-codec/1.16.1/commons-codec-1.16.1.jar
-  sha256: ec87bfb55f22cbd1b21e2190eeda28b2b312ed2a431ee49fbdcc01812d04a5e4
-- type: file
-  dest: .m2/repository/commons-codec/commons-codec/1.16.1
-  url: https://repo.maven.apache.org/maven2/commons-codec/commons-codec/1.16.1/commons-codec-1.16.1.pom
-  sha256: b826ddd92f9d7cc64371a02fa0830c154d67c98370ea54a2d196e72eb590ad28
-- type: file
   dest: .m2/repository/commons-codec/commons-codec/1.19.0
   url: https://repo.maven.apache.org/maven2/commons-codec/commons-codec/1.19.0/commons-codec-1.19.0.jar
   sha256: 5c3881e4f556855e9c532927ee0c9dfde94cc66760d5805c031a59887070af5f
@@ -43,25 +35,9 @@
   url: https://repo.maven.apache.org/maven2/commons-codec/commons-codec/1.19.0/commons-codec-1.19.0.pom
   sha256: e0f3269fa23de0c83130c5659f5f9514cc5422c0bcdf45f2eae004a78b9fca34
 - type: file
-  dest: .m2/repository/commons-io/commons-io/2.6
-  url: https://repo.maven.apache.org/maven2/commons-io/commons-io/2.6/commons-io-2.6.jar
-  sha256: f877d304660ac2a142f3865badfc971dec7ed73c747c7f8d5d2f5139ca736513
-- type: file
-  dest: .m2/repository/commons-io/commons-io/2.6
-  url: https://repo.maven.apache.org/maven2/commons-io/commons-io/2.6/commons-io-2.6.pom
-  sha256: 0c23863893a2291f5a7afdbd8d15923b3948afd87e563fa341cdcf6eae338a60
-- type: file
-  dest: .m2/repository/commons-io/commons-io/2.11.0
-  url: https://repo.maven.apache.org/maven2/commons-io/commons-io/2.11.0/commons-io-2.11.0.jar
-  sha256: 961b2f6d87dbacc5d54abf45ab7a6e2495f89b75598962d8c723cea9bc210908
-- type: file
   dest: .m2/repository/commons-io/commons-io/2.11.0
   url: https://repo.maven.apache.org/maven2/commons-io/commons-io/2.11.0/commons-io-2.11.0.pom
   sha256: 2e016fd7e3244b5f2c20acad834d93aa4790486ee1e4564641361a3e831eef59
-- type: file
-  dest: .m2/repository/commons-io/commons-io/2.13.0
-  url: https://repo.maven.apache.org/maven2/commons-io/commons-io/2.13.0/commons-io-2.13.0.pom
-  sha256: db3fed64c2e1774ebfd6b1a749037732b149b9111dd7e6b985f08dda55470439
 - type: file
   dest: .m2/repository/commons-io/commons-io/2.14.0
   url: https://repo.maven.apache.org/maven2/commons-io/commons-io/2.14.0/commons-io-2.14.0.jar
@@ -70,18 +46,6 @@
   dest: .m2/repository/commons-io/commons-io/2.14.0
   url: https://repo.maven.apache.org/maven2/commons-io/commons-io/2.14.0/commons-io-2.14.0.pom
   sha256: 34d40b58f8a86574200f08ac8b8d1d0a1aa74c72c1c7f6d898f8b8b76eda7d8b
-- type: file
-  dest: .m2/repository/commons-io/commons-io/2.15.1
-  url: https://repo.maven.apache.org/maven2/commons-io/commons-io/2.15.1/commons-io-2.15.1.jar
-  sha256: a58af12ee1b68cfd2ebb0c27caef164f084381a00ec81a48cc275fd7ea54e154
-- type: file
-  dest: .m2/repository/commons-io/commons-io/2.15.1
-  url: https://repo.maven.apache.org/maven2/commons-io/commons-io/2.15.1/commons-io-2.15.1.pom
-  sha256: 171a1af82b6759eb5740b3b8809aca80113deaf1153036f2f4445901dfd3f91d
-- type: file
-  dest: .m2/repository/commons-io/commons-io/2.16.1
-  url: https://repo.maven.apache.org/maven2/commons-io/commons-io/2.16.1/commons-io-2.16.1.jar
-  sha256: f41f7baacd716896447ace9758621f62c1c6b0a91d89acee488da26fc477c84f
 - type: file
   dest: .m2/repository/commons-io/commons-io/2.16.1
   url: https://repo.maven.apache.org/maven2/commons-io/commons-io/2.16.1/commons-io-2.16.1.pom
@@ -102,6 +66,14 @@
   dest: .m2/repository/commons-io/commons-io/2.21.0
   url: https://repo.maven.apache.org/maven2/commons-io/commons-io/2.21.0/commons-io-2.21.0.pom
   sha256: ae47795e721803ec8ff1deed74be28a811a02713bd5a3ab0ac67c2b58cb635ab
+- type: file
+  dest: .m2/repository/commons-io/commons-io/2.22.0
+  url: https://repo.maven.apache.org/maven2/commons-io/commons-io/2.22.0/commons-io-2.22.0.jar
+  sha256: 2b9a7b1f726fb86216dbd2c8321eabe0221dbd5b1be81c18e1cb53811b104758
+- type: file
+  dest: .m2/repository/commons-io/commons-io/2.22.0
+  url: https://repo.maven.apache.org/maven2/commons-io/commons-io/2.22.0/commons-io-2.22.0.pom
+  sha256: 6425cec0ea760035efa77277de85f89fa6dbed147ab3dd95b8d2cbc55340accf
 - type: file
   dest: .m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.18.6
   url: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.18.6/jackson-annotations-2.18.6.jar
@@ -143,21 +115,17 @@
   url: https://repo.maven.apache.org/maven2/com/fasterxml/oss-parent/69/oss-parent-69.pom
   sha256: 3856d584aaa1c8e33ce94c67244f71f6f70538a259ffe8e781761b9faaad875f
 - type: file
-  dest: .m2/repository/com/github/luben/zstd-jni/1.5.5-5
-  url: https://repo.maven.apache.org/maven2/com/github/luben/zstd-jni/1.5.5-5/zstd-jni-1.5.5-5.pom
-  sha256: 232c62cff322717d3d9355d278c65904b111f3d7eba038b15e115578208c2d0d
+  dest: .m2/repository/com/github/javaparser/javaparser-core/3.28.2
+  url: https://repo.maven.apache.org/maven2/com/github/javaparser/javaparser-core/3.28.2/javaparser-core-3.28.2.jar
+  sha256: b5499a3b1c40b16c0671fabe478c9aafeab38160c6fde74a6c13f42d86716ecd
 - type: file
-  dest: .m2/repository/com/github/luben/zstd-jni/1.5.5-11
-  url: https://repo.maven.apache.org/maven2/com/github/luben/zstd-jni/1.5.5-11/zstd-jni-1.5.5-11.jar
-  sha256: d75b2ced6059f81ad23e021c554259b906b6c4f2991cb772409827569ead4c1a
+  dest: .m2/repository/com/github/javaparser/javaparser-core/3.28.2
+  url: https://repo.maven.apache.org/maven2/com/github/javaparser/javaparser-core/3.28.2/javaparser-core-3.28.2.pom
+  sha256: 87d2b333dfec96896d5a49e80a95b92ef572f610e848276b45eaa061e05b4132
 - type: file
-  dest: .m2/repository/com/github/luben/zstd-jni/1.5.5-11
-  url: https://repo.maven.apache.org/maven2/com/github/luben/zstd-jni/1.5.5-11/zstd-jni-1.5.5-11.pom
-  sha256: a0152b1897c4a6e7dd36e5f686f0e631c3839b5db208b38daa11a4f6dc9b25ff
-- type: file
-  dest: .m2/repository/com/github/luben/zstd-jni/1.5.7-4
-  url: https://repo.maven.apache.org/maven2/com/github/luben/zstd-jni/1.5.7-4/zstd-jni-1.5.7-4.pom
-  sha256: 6d60134c7644852574cca4caa37573206b21ff21439fd3203c42785d071166b9
+  dest: .m2/repository/com/github/javaparser/javaparser-parent/3.28.2
+  url: https://repo.maven.apache.org/maven2/com/github/javaparser/javaparser-parent/3.28.2/javaparser-parent-3.28.2.pom
+  sha256: 0358ce75bca1a54c141e16b7f1621e973fa177ddf64fe02b0f38df23ad400543
 - type: file
   dest: .m2/repository/com/github/luben/zstd-jni/1.5.7-6
   url: https://repo.maven.apache.org/maven2/com/github/luben/zstd-jni/1.5.7-6/zstd-jni-1.5.7-6.jar
@@ -167,17 +135,17 @@
   url: https://repo.maven.apache.org/maven2/com/github/luben/zstd-jni/1.5.7-6/zstd-jni-1.5.7-6.pom
   sha256: 794d9b995ed59165c54243dcc73fe9483d7fe1af7fb80fcd89a5ae5b693f3eb7
 - type: file
+  dest: .m2/repository/com/github/luben/zstd-jni/1.5.7-9
+  url: https://repo.maven.apache.org/maven2/com/github/luben/zstd-jni/1.5.7-9/zstd-jni-1.5.7-9.jar
+  sha256: 087d02f39a46ab79b18f883ac7c3a3d6c2df1fd3bf7eaafeade699e0743d0dbe
+- type: file
+  dest: .m2/repository/com/github/luben/zstd-jni/1.5.7-9
+  url: https://repo.maven.apache.org/maven2/com/github/luben/zstd-jni/1.5.7-9/zstd-jni-1.5.7-9.pom
+  sha256: 4412e133520b8f9d01d3601080ce7fe146ee486f6a5a69ca9278d4a4ec69704d
+- type: file
   dest: .m2/repository/com/sun/activation/all/1.2.0
   url: https://repo.maven.apache.org/maven2/com/sun/activation/all/1.2.0/all-1.2.0.pom
   sha256: 1d8518e3ac7532a104e4f7be77def37c982e530723c6bdb3d67708cce2b0c2c4
-- type: file
-  dest: .m2/repository/com/thoughtworks/qdox/qdox/2.2.0
-  url: https://repo.maven.apache.org/maven2/com/thoughtworks/qdox/qdox/2.2.0/qdox-2.2.0.jar
-  sha256: c260c3230b2340af97d54bf01f7f67ebc57c901922736c881bb11cb981302be2
-- type: file
-  dest: .m2/repository/com/thoughtworks/qdox/qdox/2.2.0
-  url: https://repo.maven.apache.org/maven2/com/thoughtworks/qdox/qdox/2.2.0/qdox-2.2.0.pom
-  sha256: c850fbad0b05eada85ca1bce22409a75f758aea0ca1e47a828c6a505ad361fab
 - type: file
   dest: .m2/repository/io/airlift/airbase/112
   url: https://repo.maven.apache.org/maven2/io/airlift/airbase/112/airbase-112.pom
@@ -231,10 +199,6 @@
   url: https://repo.maven.apache.org/maven2/org/apache/apache/13/apache-13.pom
   sha256: ff513db0361fd41237bef4784968bc15aae478d4ec0a9496f811072ccaf3841d
 - type: file
-  dest: .m2/repository/org/apache/apache/18
-  url: https://repo.maven.apache.org/maven2/org/apache/apache/18/apache-18.pom
-  sha256: 7831307285fd475bbc36b20ae38e7882f11c3153b1d5930f852d44eda8f33c17
-- type: file
   dest: .m2/repository/org/apache/apache/21
   url: https://repo.maven.apache.org/maven2/org/apache/apache/21/apache-21.pom
   sha256: af10c108da014f17cafac7b52b2b4b5a3a1c18265fa2af97a325d9143537b380
@@ -242,14 +206,6 @@
   dest: .m2/repository/org/apache/apache/23
   url: https://repo.maven.apache.org/maven2/org/apache/apache/23/apache-23.pom
   sha256: bc10624e0623f36577fac5639ca2936d3240ed152fb6d8d533ab4d270543491c
-- type: file
-  dest: .m2/repository/org/apache/apache/25
-  url: https://repo.maven.apache.org/maven2/org/apache/apache/25/apache-25.pom
-  sha256: e68fc19a48cec582a6732fd0b10dbfe9feca25060963def89e547f8a3759d379
-- type: file
-  dest: .m2/repository/org/apache/apache/27
-  url: https://repo.maven.apache.org/maven2/org/apache/apache/27/apache-27.pom
-  sha256: b2b0fc69e22a650c3892f1c366d77076f29575c6738df4c7a70a44844484cdf9
 - type: file
   dest: .m2/repository/org/apache/apache/29
   url: https://repo.maven.apache.org/maven2/org/apache/apache/29/apache-29.pom
@@ -283,6 +239,14 @@
   url: https://repo.maven.apache.org/maven2/org/apache/apache/37/apache-37.pom
   sha256: 524ec4787aff73af6b3a9fafa154c7f1881b648299b663fdbfcadda1286f2353
 - type: file
+  dest: .m2/repository/org/apache/apache/39
+  url: https://repo.maven.apache.org/maven2/org/apache/apache/39/apache-39.pom
+  sha256: 71752ed4c2435a1d8385fe0a4d330f39d04efec89f0d1ba5d1598d39f7397a44
+- type: file
+  dest: .m2/repository/org/apache/apache/40
+  url: https://repo.maven.apache.org/maven2/org/apache/apache/40/apache-40.pom
+  sha256: 9c79f575a59ab5b622f591169411a4fdcfab71f8dc0440beaed87ac6b9b941f7
+- type: file
   dest: .m2/repository/org/apache/commons/commons-collections4/4.4
   url: https://repo.maven.apache.org/maven2/org/apache/commons/commons-collections4/4.4/commons-collections4-4.4.jar
   sha256: 1df8b9430b5c8ed143d7815e403e33ef5371b2400aadbe9bda0883762e0846d1
@@ -291,18 +255,6 @@
   url: https://repo.maven.apache.org/maven2/org/apache/commons/commons-collections4/4.4/commons-collections4-4.4.pom
   sha256: 271bd673839af46e73aff957e2918d4bf96f5ac4f6c6cf4d5be93fd1f1271c4d
 - type: file
-  dest: .m2/repository/org/apache/commons/commons-compress/1.23.0
-  url: https://repo.maven.apache.org/maven2/org/apache/commons/commons-compress/1.23.0/commons-compress-1.23.0.pom
-  sha256: 59dc121406ba9e8b5b512bcef4571351fed1f902b939cf527d893b7f729454c9
-- type: file
-  dest: .m2/repository/org/apache/commons/commons-compress/1.26.1
-  url: https://repo.maven.apache.org/maven2/org/apache/commons/commons-compress/1.26.1/commons-compress-1.26.1.jar
-  sha256: 27bb5d40f37c3bb7205b4a0540247df057715e9f6cbbd97d626ab8b50318bb04
-- type: file
-  dest: .m2/repository/org/apache/commons/commons-compress/1.26.1
-  url: https://repo.maven.apache.org/maven2/org/apache/commons/commons-compress/1.26.1/commons-compress-1.26.1.pom
-  sha256: 5f448a021d88c96f3840dfe619128d62e5cfb62712cd6e66dca8a7704945b06e
-- type: file
   dest: .m2/repository/org/apache/commons/commons-compress/1.28.0
   url: https://repo.maven.apache.org/maven2/org/apache/commons/commons-compress/1.28.0/commons-compress-1.28.0.jar
   sha256: e1522945218456f3649a39bc4afd70ce4bd466221519dba7d378f2141a4642ca
@@ -310,18 +262,6 @@
   dest: .m2/repository/org/apache/commons/commons-compress/1.28.0
   url: https://repo.maven.apache.org/maven2/org/apache/commons/commons-compress/1.28.0/commons-compress-1.28.0.pom
   sha256: 033f4c78d632da88d0eb8ead974fc14a264392cebf12ab6c68d6cea7adf0c64a
-- type: file
-  dest: .m2/repository/org/apache/commons/commons-lang3/3.14.0
-  url: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.14.0/commons-lang3-3.14.0.jar
-  sha256: 7b96bf3ee68949abb5bc465559ac270e0551596fa34523fddf890ec418dde13c
-- type: file
-  dest: .m2/repository/org/apache/commons/commons-lang3/3.14.0
-  url: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.14.0/commons-lang3-3.14.0.pom
-  sha256: 110438863bad37c28f906bf87016e38c7a8c758ba321e09d11dc5a2363a8e79e
-- type: file
-  dest: .m2/repository/org/apache/commons/commons-lang3/3.16.0
-  url: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.16.0/commons-lang3-3.16.0.pom
-  sha256: e280383956c2e72c1deb3a307b3b75f05ee43649b7d43f0215f7b6c7b15eea2c
 - type: file
   dest: .m2/repository/org/apache/commons/commons-lang3/3.18.0
   url: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.18.0/commons-lang3-3.18.0.jar
@@ -339,10 +279,6 @@
   url: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.20.0/commons-lang3-3.20.0.pom
   sha256: 7ca83b2709c1e7a9e03b576cd41422190379489a80866e542f8c8b955411a2aa
 - type: file
-  dest: .m2/repository/org/apache/commons/commons-parent/42
-  url: https://repo.maven.apache.org/maven2/org/apache/commons/commons-parent/42/commons-parent-42.pom
-  sha256: cd313494c670b483ec256972af1698b330e598f807002354eb765479f604b09c
-- type: file
   dest: .m2/repository/org/apache/commons/commons-parent/48
   url: https://repo.maven.apache.org/maven2/org/apache/commons/commons-parent/48/commons-parent-48.pom
   sha256: 1e1f7de9370a7b7901f128f1dacd1422be74e3f47f9558b0f79e04c0637ca0b4
@@ -351,37 +287,13 @@
   url: https://repo.maven.apache.org/maven2/org/apache/commons/commons-parent/52/commons-parent-52.pom
   sha256: 75dbe8f34e98e4c3ff42daae4a2f9eb4cbcd3b5f1047d54460ace906dbb4502e
 - type: file
-  dest: .m2/repository/org/apache/commons/commons-parent/56
-  url: https://repo.maven.apache.org/maven2/org/apache/commons/commons-parent/56/commons-parent-56.pom
-  sha256: 560c7051ddc768e1372e4087970764e4c013903c5dc6eb52c29877370dae2694
-- type: file
-  dest: .m2/repository/org/apache/commons/commons-parent/58
-  url: https://repo.maven.apache.org/maven2/org/apache/commons/commons-parent/58/commons-parent-58.pom
-  sha256: 2d4b12e18899063abd7c75278b5fa97a3729d80878ceecb6a40d946e9c0d5590
-- type: file
   dest: .m2/repository/org/apache/commons/commons-parent/62
   url: https://repo.maven.apache.org/maven2/org/apache/commons/commons-parent/62/commons-parent-62.pom
   sha256: 74cd62d68b09aad7fb9424ea88269ab76aba0d65088d9569ff273bd207427439
 - type: file
-  dest: .m2/repository/org/apache/commons/commons-parent/64
-  url: https://repo.maven.apache.org/maven2/org/apache/commons/commons-parent/64/commons-parent-64.pom
-  sha256: 6f19638994e8357b4ed734696f992057efaafa1235673998133299798e2ccddb
-- type: file
-  dest: .m2/repository/org/apache/commons/commons-parent/65
-  url: https://repo.maven.apache.org/maven2/org/apache/commons/commons-parent/65/commons-parent-65.pom
-  sha256: 6cf3495fc2e6ac913a2b7f2e03fb5908fb3f229fb06d3358dc45678d5af3e36e
-- type: file
-  dest: .m2/repository/org/apache/commons/commons-parent/66
-  url: https://repo.maven.apache.org/maven2/org/apache/commons/commons-parent/66/commons-parent-66.pom
-  sha256: 48fd6dc846e56b1f408660d163e75300f9e384bb63be482a8082a21d72a8db9c
-- type: file
   dest: .m2/repository/org/apache/commons/commons-parent/69
   url: https://repo.maven.apache.org/maven2/org/apache/commons/commons-parent/69/commons-parent-69.pom
   sha256: d50da9c39bdca823d618d1b4a03b73f196497fcb8616fd0da727c8623592a9bb
-- type: file
-  dest: .m2/repository/org/apache/commons/commons-parent/72
-  url: https://repo.maven.apache.org/maven2/org/apache/commons/commons-parent/72/commons-parent-72.pom
-  sha256: 4345debfc767b1aeac68abdd72fc67d18b521d4b390372a11b63ff0c586b2320
 - type: file
   dest: .m2/repository/org/apache/commons/commons-parent/81
   url: https://repo.maven.apache.org/maven2/org/apache/commons/commons-parent/81/commons-parent-81.pom
@@ -399,13 +311,9 @@
   url: https://repo.maven.apache.org/maven2/org/apache/commons/commons-parent/92/commons-parent-92.pom
   sha256: 94f6c027b15f6402995dd1b2c7ea35bfe1ebc88b6832b3134368b41998721953
 - type: file
-  dest: .m2/repository/org/apache/maven/maven-archiver/3.6.1
-  url: https://repo.maven.apache.org/maven2/org/apache/maven/maven-archiver/3.6.1/maven-archiver-3.6.1.jar
-  sha256: a5fd6e2121c0a3f5e5cafdf336e21ba2e67a2cf7e781f69e3b8ae28215832823
-- type: file
-  dest: .m2/repository/org/apache/maven/maven-archiver/3.6.1
-  url: https://repo.maven.apache.org/maven2/org/apache/maven/maven-archiver/3.6.1/maven-archiver-3.6.1.pom
-  sha256: 37c159530afde78680a38f15c18306cfa3750d0a05f1162c34ee980f0efcad87
+  dest: .m2/repository/org/apache/commons/commons-parent/98
+  url: https://repo.maven.apache.org/maven2/org/apache/commons/commons-parent/98/commons-parent-98.pom
+  sha256: d40318527f56033e0ff0789971cc38c856aa99a685eea11270814e7f1eda9fba
 - type: file
   dest: .m2/repository/org/apache/maven/maven-archiver/3.6.5
   url: https://repo.maven.apache.org/maven2/org/apache/maven/maven-archiver/3.6.5/maven-archiver-3.6.5.jar
@@ -415,6 +323,14 @@
   url: https://repo.maven.apache.org/maven2/org/apache/maven/maven-archiver/3.6.5/maven-archiver-3.6.5.pom
   sha256: 87b2c403256b17c3903a3ba35320ac32a79b3838b62ab9eda010a0976ca49ba3
 - type: file
+  dest: .m2/repository/org/apache/maven/maven-archiver/3.6.6
+  url: https://repo.maven.apache.org/maven2/org/apache/maven/maven-archiver/3.6.6/maven-archiver-3.6.6.jar
+  sha256: 9037dee318a68d7ee5dd2e20f2e657a39597ed2622b52e325ab9becddfbc4d38
+- type: file
+  dest: .m2/repository/org/apache/maven/maven-archiver/3.6.6
+  url: https://repo.maven.apache.org/maven2/org/apache/maven/maven-archiver/3.6.6/maven-archiver-3.6.6.pom
+  sha256: 4232a2477bcaacca4cb1b67af032d8683fc6a61aebd96a61a901ebc7e7e391e1
+- type: file
   dest: .m2/repository/org/apache/maven/maven-parent/23
   url: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/23/maven-parent-23.pom
   sha256: 5425501edd9e0bd7b01eca53cc92e06836d24851151304f9c6759e1713541685
@@ -423,29 +339,9 @@
   url: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/33/maven-parent-33.pom
   sha256: 3856e3fcd169502d5f12fe2452604ebf6c7c025f15656bfa558ea99ed29d73ea
 - type: file
-  dest: .m2/repository/org/apache/maven/maven-parent/34
-  url: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/34/maven-parent-34.pom
-  sha256: 1a8faf7a6a2b848acb26a959954ee115c0d79dbe75a6206fb3b8c7c2f45a237f
-- type: file
-  dest: .m2/repository/org/apache/maven/maven-parent/35
-  url: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/35/maven-parent-35.pom
-  sha256: d2edd4077c0abc9cc8202883c459503180424636cb39a83031ec1112394b2576
-- type: file
-  dest: .m2/repository/org/apache/maven/maven-parent/37
-  url: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/37/maven-parent-37.pom
-  sha256: bcf3700301e8221ef14da27a2f0cff71fcd03fc45276bfd84adace401e88bebc
-- type: file
   dest: .m2/repository/org/apache/maven/maven-parent/39
   url: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/39/maven-parent-39.pom
   sha256: cfe4820aa1d96ae51d1dc5b0e2a9dc582c42478c24c95ca8238f547e60bef721
-- type: file
-  dest: .m2/repository/org/apache/maven/maven-parent/40
-  url: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/40/maven-parent-40.pom
-  sha256: 17349590a6387e195dbb21c9556aa5721f37738d2b4b810a923bf1005be5290a
-- type: file
-  dest: .m2/repository/org/apache/maven/maven-parent/41
-  url: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/41/maven-parent-41.pom
-  sha256: 762fcdd4ce8621c5fa0a2cf6495ad26972a8093eb432aa3e402bc2d4e2500c53
 - type: file
   dest: .m2/repository/org/apache/maven/maven-parent/42
   url: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/42/maven-parent-42.pom
@@ -467,45 +363,54 @@
   url: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/47/maven-parent-47.pom
   sha256: 82d0112ba1907ff5fd13a2485829c97df66c6a81e075359a561a422f7d1582d3
 - type: file
-  dest: .m2/repository/org/apache/maven/plugins/maven-assembly-plugin/3.7.1
-  url: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-assembly-plugin/3.7.1/maven-assembly-plugin-3.7.1.jar
-  sha256: 1d65f810ae5de6141ff73c659dae6f9db6bad83c76b811d977eb3798a6dc1d0f
+  dest: .m2/repository/org/apache/maven/maven-parent/49
+  url: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/49/maven-parent-49.pom
+  sha256: ca906201ee34de09e76632c5dec04a9b868ee38ce68c134b765fd1871d1d3eed
 - type: file
-  dest: .m2/repository/org/apache/maven/plugins/maven-assembly-plugin/3.7.1
-  url: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-assembly-plugin/3.7.1/maven-assembly-plugin-3.7.1.pom
-  sha256: 3ddfd60e184204ccf4b2786fd31c9255554492ab657578421a03e71d8c5ca72d
+  dest: .m2/repository/org/apache/maven/maven-parent/50
+  url: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/50/maven-parent-50.pom
+  sha256: cf9f5cddd094740deb8912cfe06ddeda81f8bd914779aa9037488c27d08fe7da
 - type: file
-  dest: .m2/repository/org/apache/maven/plugins/maven-clean-plugin/3.2.0
-  url: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-clean-plugin/3.2.0/maven-clean-plugin-3.2.0.jar
-  sha256: b657bef2e1eb11e029a70cd688bde6adad29e4e99dacb18516bf651ecca32435
+  dest: .m2/repository/org/apache/maven/plugins/maven-assembly-plugin/3.8.0
+  url: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-assembly-plugin/3.8.0/maven-assembly-plugin-3.8.0.jar
+  sha256: b7c76ae8bd983b8be40cc7912538c1ac8af075d47c6bfb6d18dc513bdd37359a
 - type: file
-  dest: .m2/repository/org/apache/maven/plugins/maven-clean-plugin/3.2.0
-  url: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-clean-plugin/3.2.0/maven-clean-plugin-3.2.0.pom
-  sha256: 5b25a527e8b437d0e1bc0e589b435652c59a63eb3600f8333032abda6b11b376
+  dest: .m2/repository/org/apache/maven/plugins/maven-assembly-plugin/3.8.0
+  url: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-assembly-plugin/3.8.0/maven-assembly-plugin-3.8.0.pom
+  sha256: 02b4ab89683aa46a7df3df762eeb47fc5dfe8c5e163fade3033e20add9343bfb
 - type: file
-  dest: .m2/repository/org/apache/maven/plugins/maven-compiler-plugin/3.15.0
-  url: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-compiler-plugin/3.15.0/maven-compiler-plugin-3.15.0.jar
-  sha256: 6ea0ca0558ccf248c514aa94908d1f895a92e9b4e4604c1bb29f7a4ab1b833f0
+  dest: .m2/repository/org/apache/maven/plugins/maven-assembly-plugin
+  dest-filename: maven-metadata-central.xml
+  url: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-assembly-plugin/maven-metadata.xml
+  sha256: 88932230c7d90f9917fbdc994435a589d3812c5684c8bd980a25b2015359cbe6
 - type: file
-  dest: .m2/repository/org/apache/maven/plugins/maven-compiler-plugin/3.15.0
-  url: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-compiler-plugin/3.15.0/maven-compiler-plugin-3.15.0.pom
-  sha256: 2d2f7a7073c1def3b1473fbedad7dbfc559ed6fb0dc5a94edc347fd4905e7651
+  dest: .m2/repository/org/apache/maven/plugins/maven-clean-plugin/3.5.0
+  url: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-clean-plugin/3.5.0/maven-clean-plugin-3.5.0.jar
+  sha256: a15977e3457ff8cd803c1a37e1e53aad76e4609cd23bbca8e8f783e5c78e5fa8
 - type: file
-  dest: .m2/repository/org/apache/maven/plugins/maven-jar-plugin/3.5.0
-  url: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-jar-plugin/3.5.0/maven-jar-plugin-3.5.0.jar
-  sha256: 7562657fc3492649dee836ffdda07990aaf46f4133cad048c4dcd7330bfd3917
+  dest: .m2/repository/org/apache/maven/plugins/maven-clean-plugin/3.5.0
+  url: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-clean-plugin/3.5.0/maven-clean-plugin-3.5.0.pom
+  sha256: 9dc0a3f49b582aa36d2617c69034a66cdf5b1ec789f7e6ff506df962551fde89
 - type: file
-  dest: .m2/repository/org/apache/maven/plugins/maven-jar-plugin/3.5.0
-  url: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-jar-plugin/3.5.0/maven-jar-plugin-3.5.0.pom
-  sha256: 571d9446537993c3a7226cecb3169ee3df75710bcae8daeefb0d80768ec35917
+  dest: .m2/repository/org/apache/maven/plugins/maven-compiler-plugin/3.16.0
+  url: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-compiler-plugin/3.16.0/maven-compiler-plugin-3.16.0.jar
+  sha256: f2a6a4668dd833cfe559dd345929196e7b61ed13f6c03f8e087ffba3d85be807
 - type: file
-  dest: .m2/repository/org/apache/maven/plugins/maven-plugins/35
-  url: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-plugins/35/maven-plugins-35.pom
-  sha256: 42d759c550d723373ae34556e80930b9ed2e13495dace134adf99e64ddc8d2e1
+  dest: .m2/repository/org/apache/maven/plugins/maven-compiler-plugin/3.16.0
+  url: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-compiler-plugin/3.16.0/maven-compiler-plugin-3.16.0.pom
+  sha256: d0b2412f20f2eacfa514299e6a8e1410a8fca52e4171eb99779cca558be9343c
 - type: file
-  dest: .m2/repository/org/apache/maven/plugins/maven-plugins/41
-  url: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-plugins/41/maven-plugins-41.pom
-  sha256: 9e64593239bb69d80b2db9e595d8c0fc3cb44cf2aa5c1ed547718b4cfd732efe
+  dest: .m2/repository/org/apache/maven/plugins/maven-jar-plugin/3.5.1
+  url: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-jar-plugin/3.5.1/maven-jar-plugin-3.5.1.jar
+  sha256: c83db6059be3fec9a4a68a0e226caefaa944663008617c697e087444415181d5
+- type: file
+  dest: .m2/repository/org/apache/maven/plugins/maven-jar-plugin/3.5.1
+  url: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-jar-plugin/3.5.1/maven-jar-plugin-3.5.1.pom
+  sha256: 32de38ee39a6985e777019a6364774c02781ee312f9f4e530bbdb45b875b1e38
+- type: file
+  dest: .m2/repository/org/apache/maven/plugins/maven-plugins/44
+  url: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-plugins/44/maven-plugins-44.pom
+  sha256: d7801d725de2abb706efb931e22eac5df4d0c7fc8c9ea9a4d9986782407aaff7
 - type: file
   dest: .m2/repository/org/apache/maven/plugins/maven-plugins/45
   url: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-plugins/45/maven-plugins-45.pom
@@ -515,21 +420,25 @@
   url: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-plugins/47/maven-plugins-47.pom
   sha256: 58ddbb8e429cb5e9054c2f5f7b7cdfeb7adbcdfda21d92b67f67fa2b94edf982
 - type: file
-  dest: .m2/repository/org/apache/maven/plugins/maven-resources-plugin/3.4.0
-  url: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-resources-plugin/3.4.0/maven-resources-plugin-3.4.0.jar
-  sha256: 72c7d66ea49256ea64a82b28a15df69177d13066d12afeb4a1ee0616da4648f1
+  dest: .m2/repository/org/apache/maven/plugins/maven-plugins/49
+  url: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-plugins/49/maven-plugins-49.pom
+  sha256: 4225f860bccdcb48a315de478e70ab817b411077974de5c9d1b8e2761be5f515
 - type: file
-  dest: .m2/repository/org/apache/maven/plugins/maven-resources-plugin/3.4.0
-  url: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-resources-plugin/3.4.0/maven-resources-plugin-3.4.0.pom
-  sha256: 3879fb442ab95cc8a3f07459667873dab832fa99fe5f17be3e474f90ea6f6d2a
+  dest: .m2/repository/org/apache/maven/plugins/maven-resources-plugin/3.5.0
+  url: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-resources-plugin/3.5.0/maven-resources-plugin-3.5.0.jar
+  sha256: 2c923c63a197565a3e78f2b16d762d0f49bb83250dd2b1e6286704ea0f447060
 - type: file
-  dest: .m2/repository/org/apache/maven/plugins/maven-surefire-plugin/3.5.4
-  url: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-surefire-plugin/3.5.4/maven-surefire-plugin-3.5.4.jar
-  sha256: d25d73f73b70bfc85dcf949c9c58eaa9ecf79709dd8be19d6f92d72b8720dd61
+  dest: .m2/repository/org/apache/maven/plugins/maven-resources-plugin/3.5.0
+  url: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-resources-plugin/3.5.0/maven-resources-plugin-3.5.0.pom
+  sha256: 9f2275ca2ba3a3ab38caf6c2bc21be787c7305ea5333d1c33f52a530afc0bc7f
 - type: file
-  dest: .m2/repository/org/apache/maven/plugins/maven-surefire-plugin/3.5.4
-  url: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-surefire-plugin/3.5.4/maven-surefire-plugin-3.5.4.pom
-  sha256: 8163596b9d88c343e077050b76d3965700d2c60c4c59e01b9b40e5ed9e20c237
+  dest: .m2/repository/org/apache/maven/plugins/maven-surefire-plugin/3.6.1
+  url: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-surefire-plugin/3.6.1/maven-surefire-plugin-3.6.1.jar
+  sha256: a67d0fee7dd2db3cf5678a6fa8bdcd8faa4c4454c2ce4a69c327e92b5a653015
+- type: file
+  dest: .m2/repository/org/apache/maven/plugins/maven-surefire-plugin/3.6.1
+  url: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-surefire-plugin/3.6.1/maven-surefire-plugin-3.6.1.pom
+  sha256: 80da92a71046396952147a158bbf824beaed602363a53f63aac2f53a9148f562
 - type: file
   dest: .m2/repository/org/apache/maven/resolver/maven-resolver-api/1.4.1
   url: https://repo.maven.apache.org/maven2/org/apache/maven/resolver/maven-resolver-api/1.4.1/maven-resolver-api-1.4.1.jar
@@ -539,6 +448,14 @@
   url: https://repo.maven.apache.org/maven2/org/apache/maven/resolver/maven-resolver-api/1.4.1/maven-resolver-api-1.4.1.pom
   sha256: 335513ce1dd2cf4c7d1dbfa1b8aa14656d9be5f9f3f0d0875ac528893c9f0f06
 - type: file
+  dest: .m2/repository/org/apache/maven/resolver/maven-resolver-api/2.0.24
+  url: https://repo.maven.apache.org/maven2/org/apache/maven/resolver/maven-resolver-api/2.0.24/maven-resolver-api-2.0.24.jar
+  sha256: 1ec0c3370158fd631dc3dcfc8b8f24041e6081f34f329dab1b8fe75c1007ca33
+- type: file
+  dest: .m2/repository/org/apache/maven/resolver/maven-resolver-api/2.0.24
+  url: https://repo.maven.apache.org/maven2/org/apache/maven/resolver/maven-resolver-api/2.0.24/maven-resolver-api-2.0.24.pom
+  sha256: bac2ec0e9dc83f177ec5c4e8d41780d2e1841601dca1fdd3e8164ce8fdcc3b53
+- type: file
   dest: .m2/repository/org/apache/maven/resolver/maven-resolver-util/1.4.1
   url: https://repo.maven.apache.org/maven2/org/apache/maven/resolver/maven-resolver-util/1.4.1/maven-resolver-util-1.4.1.jar
   sha256: 6b2184872fa7cc2ef5a90481b56af9711c15b371e69ab52f0f31bf24e910dd82
@@ -547,9 +464,21 @@
   url: https://repo.maven.apache.org/maven2/org/apache/maven/resolver/maven-resolver-util/1.4.1/maven-resolver-util-1.4.1.pom
   sha256: a58c932e967e85e7bcb8d4adaedd14a5221a1750a1d089c5086c4d73df505155
 - type: file
+  dest: .m2/repository/org/apache/maven/resolver/maven-resolver-util/2.0.24
+  url: https://repo.maven.apache.org/maven2/org/apache/maven/resolver/maven-resolver-util/2.0.24/maven-resolver-util-2.0.24.jar
+  sha256: 3fb490e1799f18aa22a05babdc57a74a3a1020c924890865a4cab7a7a34cd286
+- type: file
+  dest: .m2/repository/org/apache/maven/resolver/maven-resolver-util/2.0.24
+  url: https://repo.maven.apache.org/maven2/org/apache/maven/resolver/maven-resolver-util/2.0.24/maven-resolver-util-2.0.24.pom
+  sha256: e4c4f004f186d6d97a779bc4b6bde6914df9e2bd53d957d12cf782f09a2edcbc
+- type: file
   dest: .m2/repository/org/apache/maven/resolver/maven-resolver/1.4.1
   url: https://repo.maven.apache.org/maven2/org/apache/maven/resolver/maven-resolver/1.4.1/maven-resolver-1.4.1.pom
   sha256: 831c3849751101226495acfe9119582feb734a4539b070e0fbd9e85b03b501ce
+- type: file
+  dest: .m2/repository/org/apache/maven/resolver/maven-resolver/2.0.24
+  url: https://repo.maven.apache.org/maven2/org/apache/maven/resolver/maven-resolver/2.0.24/maven-resolver-2.0.24.pom
+  sha256: 84e91db544a36e0a9671626c4c89870f52ad54592e449def1b2b64c97696444b
 - type: file
   dest: .m2/repository/org/apache/maven/shared/file-management/3.2.0
   url: https://repo.maven.apache.org/maven2/org/apache/maven/shared/file-management/3.2.0/file-management-3.2.0.jar
@@ -559,14 +488,6 @@
   url: https://repo.maven.apache.org/maven2/org/apache/maven/shared/file-management/3.2.0/file-management-3.2.0.pom
   sha256: 04e3bdd6d1920d1cdba206bc35dd3c6e0646c5730969f8b5d5397e5f1c7b5edd
 - type: file
-  dest: .m2/repository/org/apache/maven/shared/maven-common-artifact-filters/3.3.2
-  url: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-common-artifact-filters/3.3.2/maven-common-artifact-filters-3.3.2.jar
-  sha256: 2be8b810cf0937ff4bb7bef8ce78a8faad17ca2182751055ac7df54d5510b908
-- type: file
-  dest: .m2/repository/org/apache/maven/shared/maven-common-artifact-filters/3.3.2
-  url: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-common-artifact-filters/3.3.2/maven-common-artifact-filters-3.3.2.pom
-  sha256: 214677844a23cf33f09f58ecd29dec08dd005ffa4e20381b4b5c56059236a237
-- type: file
   dest: .m2/repository/org/apache/maven/shared/maven-common-artifact-filters/3.4.0
   url: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-common-artifact-filters/3.4.0/maven-common-artifact-filters-3.4.0.jar
   sha256: 931a77aa9dad6c91f10fcfafa70adc7608c004576b4924c74ecbffb27568a880
@@ -574,14 +495,6 @@
   dest: .m2/repository/org/apache/maven/shared/maven-common-artifact-filters/3.4.0
   url: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-common-artifact-filters/3.4.0/maven-common-artifact-filters-3.4.0.pom
   sha256: c93581d69b337c1fcc0957c727c430180b6387276ef1d3c2976c175e93765eb1
-- type: file
-  dest: .m2/repository/org/apache/maven/shared/maven-filtering/3.3.2
-  url: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-filtering/3.3.2/maven-filtering-3.3.2.jar
-  sha256: 96739b6e16cd6b04529f4527553e92909090f42c222e2401e1df7e7da0cd1e50
-- type: file
-  dest: .m2/repository/org/apache/maven/shared/maven-filtering/3.3.2
-  url: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-filtering/3.3.2/maven-filtering-3.3.2.pom
-  sha256: 6c0550e9d7f92b3ca458a60b64a810111da223ca1e945d9db2d2ef46432e26f5
 - type: file
   dest: .m2/repository/org/apache/maven/shared/maven-filtering/3.4.0
   url: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-filtering/3.4.0/maven-filtering-3.4.0.jar
@@ -591,25 +504,21 @@
   url: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-filtering/3.4.0/maven-filtering-3.4.0.pom
   sha256: bb698e6a90534e82a8842a199b7dff470781a822d4e5868fb76ba953ed08ed6a
 - type: file
+  dest: .m2/repository/org/apache/maven/shared/maven-filtering/3.5.0
+  url: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-filtering/3.5.0/maven-filtering-3.5.0.jar
+  sha256: 7adb0e46b5fff4fc03aab4baafbdee0b29e444cffe4478858c63082d497220bf
+- type: file
+  dest: .m2/repository/org/apache/maven/shared/maven-filtering/3.5.0
+  url: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-filtering/3.5.0/maven-filtering-3.5.0.pom
+  sha256: 06b492b0244a82434470161f851b247271ec8fdaeea1c29de98abde066f80c64
+- type: file
   dest: .m2/repository/org/apache/maven/shared/maven-shared-components/19
   url: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-components/19/maven-shared-components-19.pom
   sha256: d82408269aada2eb1521ee8ff17f7c67333684f8ed2a09a9e35badd2e7575957
 - type: file
-  dest: .m2/repository/org/apache/maven/shared/maven-shared-components/34
-  url: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-components/34/maven-shared-components-34.pom
-  sha256: 64d0edb5f21cfff600b1c3ab7d45f9754cd18ba5fbf83b3d1bb7c4849437d8e3
-- type: file
-  dest: .m2/repository/org/apache/maven/shared/maven-shared-components/37
-  url: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-components/37/maven-shared-components-37.pom
-  sha256: 72ab6f7efae60892e6457871a951326a9ad7f92932d34a97715d0908b87874d3
-- type: file
   dest: .m2/repository/org/apache/maven/shared/maven-shared-components/39
   url: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-components/39/maven-shared-components-39.pom
   sha256: 17e81388d88ba61c4055450ec90a32ee30acd07f46dc6e31e096b8e53735f4b2
-- type: file
-  dest: .m2/repository/org/apache/maven/shared/maven-shared-components/40
-  url: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-components/40/maven-shared-components-40.pom
-  sha256: b1ffeb3c2ae99f1f45a8058a910bbdbbd0ead1f2312e58bd1818db3bfc77974f
 - type: file
   dest: .m2/repository/org/apache/maven/shared/maven-shared-components/42
   url: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-components/42/maven-shared-components-42.pom
@@ -627,6 +536,10 @@
   url: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-components/45/maven-shared-components-45.pom
   sha256: 5879e023d9bcafda006d28b42b2495c6f3db587d3e71eefa0a3cedeeea36d987
 - type: file
+  dest: .m2/repository/org/apache/maven/shared/maven-shared-components/47
+  url: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-components/47/maven-shared-components-47.pom
+  sha256: 3bd3d07c910477091bb9602f931f696c4aa115c86a322bff6a604ec7543afc07
+- type: file
   dest: .m2/repository/org/apache/maven/shared/maven-shared-incremental/1.1
   url: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-incremental/1.1/maven-shared-incremental-1.1.jar
   sha256: 61988e54486a5dc38f06c70fdae5b108556c63bd433697b9f4305fcdb30fa40e
@@ -634,14 +547,6 @@
   dest: .m2/repository/org/apache/maven/shared/maven-shared-incremental/1.1
   url: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-incremental/1.1/maven-shared-incremental-1.1.pom
   sha256: f21d19eb49b4a66cd85354a9ee7335439ea92a368173760a202766008cc19924
-- type: file
-  dest: .m2/repository/org/apache/maven/shared/maven-shared-utils/3.3.4
-  url: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-utils/3.3.4/maven-shared-utils-3.3.4.jar
-  sha256: 7925d9c5a0e2040d24b8fae3f612eb399cbffe5838b33ba368777dc7bddf6dda
-- type: file
-  dest: .m2/repository/org/apache/maven/shared/maven-shared-utils/3.3.4
-  url: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-utils/3.3.4/maven-shared-utils-3.3.4.pom
-  sha256: bf83482d96f76d63699d63e125e64f4ac73c8178985733662dbd69af9c60339e
 - type: file
   dest: .m2/repository/org/apache/maven/shared/maven-shared-utils/3.4.2
   url: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-utils/3.4.2/maven-shared-utils-3.4.2.jar
@@ -651,77 +556,65 @@
   url: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-utils/3.4.2/maven-shared-utils-3.4.2.pom
   sha256: a941745d7faeb8dc9a75edc2c330c994b7440b9a44d21142716b6053967a41c1
 - type: file
-  dest: .m2/repository/org/apache/maven/surefire/maven-surefire-common/3.5.4
-  url: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/maven-surefire-common/3.5.4/maven-surefire-common-3.5.4.jar
-  sha256: 902e637f8936c1a11d9046e6d7cc9bcb6945f30cc1f7cf646077aa26816a7a44
+  dest: .m2/repository/org/apache/maven/surefire/maven-surefire-common/3.6.1
+  url: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/maven-surefire-common/3.6.1/maven-surefire-common-3.6.1.jar
+  sha256: c71d5496fa762827db549389422c26bb27d44bb9fef790a51935caaf50350552
 - type: file
-  dest: .m2/repository/org/apache/maven/surefire/maven-surefire-common/3.5.4
-  url: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/maven-surefire-common/3.5.4/maven-surefire-common-3.5.4.pom
-  sha256: 6c9f545bcd2c0ec74dfba6afb542455de44b665656b35614b2055be8e0db656e
+  dest: .m2/repository/org/apache/maven/surefire/maven-surefire-common/3.6.1
+  url: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/maven-surefire-common/3.6.1/maven-surefire-common-3.6.1.pom
+  sha256: 9d2c65943eead0e717c98479871fdbef6fda1587bd0f1129fba30b9c0cb03750
 - type: file
-  dest: .m2/repository/org/apache/maven/surefire/surefire-api/3.5.4
-  url: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-api/3.5.4/surefire-api-3.5.4.jar
-  sha256: dbd7aa157b556cc3d76e0fd0a13793b789358117975565ad5c755e00e32e5619
+  dest: .m2/repository/org/apache/maven/surefire/surefire-api/3.6.1
+  url: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-api/3.6.1/surefire-api-3.6.1.jar
+  sha256: de84c80cedda049456cea40dd8bdc2027be13b51187c64a5718c741e7e7fb78c
 - type: file
-  dest: .m2/repository/org/apache/maven/surefire/surefire-api/3.5.4
-  url: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-api/3.5.4/surefire-api-3.5.4.pom
-  sha256: 599f23931f427ca0f2b0f4e9581f79f51f89435c44e1a1479d6d14e60d75810c
+  dest: .m2/repository/org/apache/maven/surefire/surefire-api/3.6.1
+  url: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-api/3.6.1/surefire-api-3.6.1.pom
+  sha256: 69860b1c11b272d7b9f925caa45e85b9e37207a2e7e98d0abab6225108929880
 - type: file
-  dest: .m2/repository/org/apache/maven/surefire/surefire-booter/3.5.4
-  url: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-booter/3.5.4/surefire-booter-3.5.4.jar
-  sha256: d4dd6df150bd9a3630e3948917588af1317e7722c4f4d386ee6044ac681064c7
+  dest: .m2/repository/org/apache/maven/surefire/surefire-booter/3.6.1
+  url: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-booter/3.6.1/surefire-booter-3.6.1.jar
+  sha256: 7acdda087826580c5a5cb0fcbdbd3e6163298feb3235acc553119c0f11623b47
 - type: file
-  dest: .m2/repository/org/apache/maven/surefire/surefire-booter/3.5.4
-  url: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-booter/3.5.4/surefire-booter-3.5.4.pom
-  sha256: a7e0d7d24997e5df159f7746c036c3787ee9caa7404f340bfcce69d38c05c2db
+  dest: .m2/repository/org/apache/maven/surefire/surefire-booter/3.6.1
+  url: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-booter/3.6.1/surefire-booter-3.6.1.pom
+  sha256: aedc7b7ceaf2e1ba4a77e6941b05b1956a4ec81ad55911983786330fce0ac662
 - type: file
-  dest: .m2/repository/org/apache/maven/surefire/surefire-extensions-api/3.5.4
-  url: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-extensions-api/3.5.4/surefire-extensions-api-3.5.4.jar
-  sha256: d4bfeba02a1952f8524bf120d20415cfd507b0d56a442414765f8095e26fe0b1
+  dest: .m2/repository/org/apache/maven/surefire/surefire-extensions-api/3.6.1
+  url: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-extensions-api/3.6.1/surefire-extensions-api-3.6.1.jar
+  sha256: 619e0a465e7506c019c5d1627d4629b495c7a171004a778fd9baf3297e8df11e
 - type: file
-  dest: .m2/repository/org/apache/maven/surefire/surefire-extensions-api/3.5.4
-  url: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-extensions-api/3.5.4/surefire-extensions-api-3.5.4.pom
-  sha256: 24738bdd9db0da0c90394020e56f197b60018666556a0a2bc85bbcc20d16e679
+  dest: .m2/repository/org/apache/maven/surefire/surefire-extensions-api/3.6.1
+  url: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-extensions-api/3.6.1/surefire-extensions-api-3.6.1.pom
+  sha256: da9bfd02374e041e06836dad5db475e9db486eedd84959dc126b2dcd23029ed2
 - type: file
-  dest: .m2/repository/org/apache/maven/surefire/surefire-extensions-spi/3.5.4
-  url: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-extensions-spi/3.5.4/surefire-extensions-spi-3.5.4.jar
-  sha256: 68c7cde0ffde31a18e95433f122e0b55ec6cec9b08e0af16e6314e2c029cd2d2
+  dest: .m2/repository/org/apache/maven/surefire/surefire-extensions-spi/3.6.1
+  url: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-extensions-spi/3.6.1/surefire-extensions-spi-3.6.1.jar
+  sha256: 99ec0c43fd9f644d618d34c44bb8ec98c43a035448a80d623c0205b89d593b3a
 - type: file
-  dest: .m2/repository/org/apache/maven/surefire/surefire-extensions-spi/3.5.4
-  url: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-extensions-spi/3.5.4/surefire-extensions-spi-3.5.4.pom
-  sha256: c0811e33b690e845e07d2fbd1c6c2dd3638036dc458c29bc47af4e0e3e93a7fd
+  dest: .m2/repository/org/apache/maven/surefire/surefire-extensions-spi/3.6.1
+  url: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-extensions-spi/3.6.1/surefire-extensions-spi-3.6.1.pom
+  sha256: 4969c424f2db4f53b68934980b21000a139fd70bdf1c8941bc22edb74eeb7b8a
 - type: file
-  dest: .m2/repository/org/apache/maven/surefire/surefire-logger-api/3.5.4
-  url: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-logger-api/3.5.4/surefire-logger-api-3.5.4.jar
-  sha256: e8ec1e4d85dc2a71819dfb4a27507258175569941aa4a27ee08ec899319dbd24
+  dest: .m2/repository/org/apache/maven/surefire/surefire-logger-api/3.6.1
+  url: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-logger-api/3.6.1/surefire-logger-api-3.6.1.jar
+  sha256: 8b785827526c78367dc3554b86f7520b1a432808f70eb3d84b1a5fc13a8449fa
 - type: file
-  dest: .m2/repository/org/apache/maven/surefire/surefire-logger-api/3.5.4
-  url: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-logger-api/3.5.4/surefire-logger-api-3.5.4.pom
-  sha256: c1233d2f02f7d9bd9a4df7d3ee6315c29f0c46d271e484e70c168df0e2fb1eba
+  dest: .m2/repository/org/apache/maven/surefire/surefire-logger-api/3.6.1
+  url: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-logger-api/3.6.1/surefire-logger-api-3.6.1.pom
+  sha256: f323e39c6e37a14ae8dee7277c8b2cc237828e3f80f1c1b521892b853e0637d9
 - type: file
-  dest: .m2/repository/org/apache/maven/surefire/surefire-shared-utils/3.5.4
-  url: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-shared-utils/3.5.4/surefire-shared-utils-3.5.4.jar
-  sha256: 6cc66d1d5816d6088be1b45574f0e6dab733a03d021848556a3d810e865aee2e
+  dest: .m2/repository/org/apache/maven/surefire/surefire-shared-utils/3.6.1
+  url: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-shared-utils/3.6.1/surefire-shared-utils-3.6.1.jar
+  sha256: a6c12347651a68928a9153cd328410c0efbd4b76ea6b1963cf8004716ee3fecc
 - type: file
-  dest: .m2/repository/org/apache/maven/surefire/surefire-shared-utils/3.5.4
-  url: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-shared-utils/3.5.4/surefire-shared-utils-3.5.4.pom
-  sha256: 8f4f05569579d4ecf3240fc684d04f0fcdd50eaeb86ad4ed778474c53edc7d87
+  dest: .m2/repository/org/apache/maven/surefire/surefire-shared-utils/3.6.1
+  url: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-shared-utils/3.6.1/surefire-shared-utils-3.6.1.pom
+  sha256: fce8fbcf008d491b94fb08220225a28d3f890976e4d59be300be4e12e538f646
 - type: file
-  dest: .m2/repository/org/apache/maven/surefire/surefire/3.5.4
-  url: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire/3.5.4/surefire-3.5.4.pom
-  sha256: d4886a0ce0d92d0de0f41f6a5309d4b53559080c4b2cb0bba47db548a7efe292
-- type: file
-  dest: .m2/repository/org/codehaus/plexus/plexus-archiver/4.8.0
-  url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-archiver/4.8.0/plexus-archiver-4.8.0.pom
-  sha256: a76eb8d9750adb54408f7186460593ec8068bb9f7ded97634a8c5af296d5a28d
-- type: file
-  dest: .m2/repository/org/codehaus/plexus/plexus-archiver/4.9.2
-  url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-archiver/4.9.2/plexus-archiver-4.9.2.jar
-  sha256: a837bd7d73291564dc8e8c826de0fede75896527a35bdcddb77b0545ee656a4c
-- type: file
-  dest: .m2/repository/org/codehaus/plexus/plexus-archiver/4.9.2
-  url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-archiver/4.9.2/plexus-archiver-4.9.2.pom
-  sha256: 7b4a569c92f60c859ae69594f8935d11bcbb940d86c518742c30f0925a48ba9f
+  dest: .m2/repository/org/apache/maven/surefire/surefire/3.6.1
+  url: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire/3.6.1/surefire-3.6.1.pom
+  sha256: 83caadbb007daee4653825100ab85a7a3deb5f32aae61cdd3507bddf968a062e
 - type: file
   dest: .m2/repository/org/codehaus/plexus/plexus-archiver/4.10.2
   url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-archiver/4.10.2/plexus-archiver-4.10.2.pom
@@ -735,73 +628,69 @@
   url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-archiver/4.10.4/plexus-archiver-4.10.4.pom
   sha256: 53a2103d9257c801a8fc9c211d9fedea7e3ee1bf516bbbc28021ef45c1a219c5
 - type: file
-  dest: .m2/repository/org/codehaus/plexus/plexus-compilers/2.16.2
-  url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compilers/2.16.2/plexus-compilers-2.16.2.pom
-  sha256: 835e6a3f53ed9f39d14a0fd2b367a47fde78698115464eddba4b5c5d9fd1250f
+  dest: .m2/repository/org/codehaus/plexus/plexus-archiver/4.12.0
+  url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-archiver/4.12.0/plexus-archiver-4.12.0.jar
+  sha256: b1e9798a6d711d1e7760d50c78be8be746bb546b87df0a2d7ef67db5eda5431e
 - type: file
-  dest: .m2/repository/org/codehaus/plexus/plexus-compiler-api/2.16.2
-  url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-api/2.16.2/plexus-compiler-api-2.16.2.jar
-  sha256: db34d13c8d688063a946922f4de448c909ba43fec355ea15514495f33072b031
+  dest: .m2/repository/org/codehaus/plexus/plexus-archiver/4.12.0
+  url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-archiver/4.12.0/plexus-archiver-4.12.0.pom
+  sha256: 4b3b26c438d0b41d5a0613787115ea4013adeae1478314535976b2b3a65fc2f8
 - type: file
-  dest: .m2/repository/org/codehaus/plexus/plexus-compiler-api/2.16.2
-  url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-api/2.16.2/plexus-compiler-api-2.16.2.pom
-  sha256: ae7ca19e5a3bafdf92a403edf8af5876c746024424059c719b1544de48384ff8
+  dest: .m2/repository/org/codehaus/plexus/plexus-build-api/1.2.0
+  url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-build-api/1.2.0/plexus-build-api-1.2.0.jar
+  sha256: 570ae55a95e1887c3004882d30dc4e9035d2a46ba8d58b991de04175f141d88f
 - type: file
-  dest: .m2/repository/org/codehaus/plexus/plexus-compiler-javac/2.16.2
-  url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-javac/2.16.2/plexus-compiler-javac-2.16.2.jar
-  sha256: e48141c146d6cb96619aafb07b2e10e1ac08f339e96ae4067ddd9c2d0f626672
+  dest: .m2/repository/org/codehaus/plexus/plexus-build-api/1.2.0
+  url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-build-api/1.2.0/plexus-build-api-1.2.0.pom
+  sha256: 47c7b0e65718ca89df6fdf5cb3f24a49e076cacd9499236c7e18ad78e993cddb
 - type: file
-  dest: .m2/repository/org/codehaus/plexus/plexus-compiler-javac/2.16.2
-  url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-javac/2.16.2/plexus-compiler-javac-2.16.2.pom
-  sha256: b648754e6d99b381f7fc40328849c6f24d454263c03cf89c737d7c29831eb208
+  dest: .m2/repository/org/codehaus/plexus/plexus-compilers/2.17.0
+  url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compilers/2.17.0/plexus-compilers-2.17.0.pom
+  sha256: a7bd62ce59cd3822b8202228471eb363af269128af71db9c3b24ec56c2b1a850
 - type: file
-  dest: .m2/repository/org/codehaus/plexus/plexus-compiler-manager/2.16.2
-  url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-manager/2.16.2/plexus-compiler-manager-2.16.2.jar
-  sha256: 99630ac196571a2754baa143a12723795b13020631902a6dff18dfb997e59b0e
+  dest: .m2/repository/org/codehaus/plexus/plexus-compiler-api/2.17.0
+  url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-api/2.17.0/plexus-compiler-api-2.17.0.jar
+  sha256: b748c05658b1fed1ceb73f527a05983593572e351d90b411f780ed1fa05b4afa
 - type: file
-  dest: .m2/repository/org/codehaus/plexus/plexus-compiler-manager/2.16.2
-  url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-manager/2.16.2/plexus-compiler-manager-2.16.2.pom
-  sha256: ba8d233dd73fc97c10f84bf23ef8f632cd19ced0f85dc335be2bdcb8e28e7bd0
+  dest: .m2/repository/org/codehaus/plexus/plexus-compiler-api/2.17.0
+  url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-api/2.17.0/plexus-compiler-api-2.17.0.pom
+  sha256: ed9896ab386e164848a24801fb8bb44664fba0b1b0eaacd41ef09231422946cc
 - type: file
-  dest: .m2/repository/org/codehaus/plexus/plexus-compiler/2.16.2
-  url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler/2.16.2/plexus-compiler-2.16.2.pom
-  sha256: 53124330e5e1b45d1ef6eff5e41c4d4defe04403e5c894795b44269515b6611e
+  dest: .m2/repository/org/codehaus/plexus/plexus-compiler-javac/2.17.0
+  url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-javac/2.17.0/plexus-compiler-javac-2.17.0.jar
+  sha256: b183ab7658582be5b77105a96b69a57643fa0098d30217b9bb19967881f61de4
 - type: file
-  dest: .m2/repository/org/codehaus/plexus/plexus-interpolation/1.26
-  url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-interpolation/1.26/plexus-interpolation-1.26.pom
-  sha256: e1c10b3a6335641eb74a668daa9ee86ae4ab06610174e59ba07c8c68042327f7
+  dest: .m2/repository/org/codehaus/plexus/plexus-compiler-javac/2.17.0
+  url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-javac/2.17.0/plexus-compiler-javac-2.17.0.pom
+  sha256: 4408d69bebbf7f4d63bcd57f1276b96f14a2ab4d666004d5d7c4f977ad18c91c
 - type: file
-  dest: .m2/repository/org/codehaus/plexus/plexus-interpolation/1.27
-  url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-interpolation/1.27/plexus-interpolation-1.27.jar
-  sha256: 3fb4fb6143fdf964024c3cb738551524b9ea84e5c211cd660c559ad0703e5230
+  dest: .m2/repository/org/codehaus/plexus/plexus-compiler-manager/2.17.0
+  url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-manager/2.17.0/plexus-compiler-manager-2.17.0.jar
+  sha256: 0f18f85a552c6d3f702867938985d75ec32632209384fe8d76edf8014cedf2c2
+- type: file
+  dest: .m2/repository/org/codehaus/plexus/plexus-compiler-manager/2.17.0
+  url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-manager/2.17.0/plexus-compiler-manager-2.17.0.pom
+  sha256: 00eaece2225d5ff2e0936a7041699aa818f668b878f93996065258fc0b8904c7
+- type: file
+  dest: .m2/repository/org/codehaus/plexus/plexus-compiler/2.17.0
+  url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler/2.17.0/plexus-compiler-2.17.0.pom
+  sha256: 62eae3b1bb053060b4375c393664a9559afdfafd6de133924f81794aa20caf68
 - type: file
   dest: .m2/repository/org/codehaus/plexus/plexus-interpolation/1.27
   url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-interpolation/1.27/plexus-interpolation-1.27.pom
   sha256: d54fbcbc4399e352322874a4128b9d28fe9fe1583f89ec361de242ea38d33f9b
 - type: file
   dest: .m2/repository/org/codehaus/plexus/plexus-interpolation/1.28
-  url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-interpolation/1.28/plexus-interpolation-1.28.jar
-  sha256: ab2a8715570438a2e4164d85ad3e8d489eabc38ea5093c2eb8ab7f58403535b5
-- type: file
-  dest: .m2/repository/org/codehaus/plexus/plexus-interpolation/1.28
   url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-interpolation/1.28/plexus-interpolation-1.28.pom
   sha256: 0f4665c943df2692d75e28b6b24923ab18ff00369b8c7f5eba4bedef07e4ecd4
 - type: file
-  dest: .m2/repository/org/codehaus/plexus/plexus-io/3.4.1
-  url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-io/3.4.1/plexus-io-3.4.1.pom
-  sha256: 7cd6047a0beec84b4d0d4c1a8ff4c9adb10c3f18e4fe18622f6ee7d4592b9a87
+  dest: .m2/repository/org/codehaus/plexus/plexus-interpolation/1.29
+  url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-interpolation/1.29/plexus-interpolation-1.29.jar
+  sha256: 088d444dbcedfb384630d8686697ece3c401d6f33c8f8b3aa7259ea1c6996878
 - type: file
-  dest: .m2/repository/org/codehaus/plexus/plexus-io/3.4.2
-  url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-io/3.4.2/plexus-io-3.4.2.jar
-  sha256: 6ba7fb0db6bfa348c248df3f983ae31318e9c14f35a86a932af5ffd7450aa62a
-- type: file
-  dest: .m2/repository/org/codehaus/plexus/plexus-io/3.4.2
-  url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-io/3.4.2/plexus-io-3.4.2.pom
-  sha256: aafc90ce29fe79bc6a0aeafb2bf6bdeaf979a1b8211493428a2290228170355d
-- type: file
-  dest: .m2/repository/org/codehaus/plexus/plexus-io/3.5.1
-  url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-io/3.5.1/plexus-io-3.5.1.pom
-  sha256: f7a76d3a3bbeb53f5f36e19ee57ddc2099f3be1d599039090254d1f0fdf0b854
+  dest: .m2/repository/org/codehaus/plexus/plexus-interpolation/1.29
+  url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-interpolation/1.29/plexus-interpolation-1.29.pom
+  sha256: ce0d5634297bb1e065dddfdc8a2a5675717c08e8f4783edcf581543711516938
 - type: file
   dest: .m2/repository/org/codehaus/plexus/plexus-io/3.6.0
   url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-io/3.6.0/plexus-io-3.6.0.jar
@@ -811,37 +700,25 @@
   url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-io/3.6.0/plexus-io-3.6.0.pom
   sha256: 653432ed213573b6b209deb7346dc2ed89f20e647dbdb6fc868051b334b31d27
 - type: file
-  dest: .m2/repository/org/codehaus/plexus/plexus-java/1.5.0
-  url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-java/1.5.0/plexus-java-1.5.0.jar
-  sha256: df1186d2fc652c4bedd9809638292000787f21a157a1e15e880134fa9fcbedb2
+  dest: .m2/repository/org/codehaus/plexus/plexus-java/1.6.0
+  url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-java/1.6.0/plexus-java-1.6.0.jar
+  sha256: 6baf4d39fe0797a5d623218215568252b2b94049c984d71e8b4da2925e024705
 - type: file
-  dest: .m2/repository/org/codehaus/plexus/plexus-java/1.5.0
-  url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-java/1.5.0/plexus-java-1.5.0.pom
-  sha256: 1133991af570f16d65af64b4269869ad2f7acd13513c28303f153eeb699acbc1
+  dest: .m2/repository/org/codehaus/plexus/plexus-java/1.6.0
+  url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-java/1.6.0/plexus-java-1.6.0.pom
+  sha256: e758a3f1464627847d45e3b909fc6dd2f587c1471e0d0daa2975d6434458318d
 - type: file
-  dest: .m2/repository/org/codehaus/plexus/plexus-java/1.5.2
-  url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-java/1.5.2/plexus-java-1.5.2.jar
-  sha256: 1e6a4298e145c1e23af430b04ac53d76dc11077e0f3d36ef9c027ce790d96505
+  dest: .m2/repository/org/codehaus/plexus/plexus-languages/1.6.0
+  url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-languages/1.6.0/plexus-languages-1.6.0.pom
+  sha256: 57b98b5fd9c81bf78bd34cbe0faf11d9613b2f472ffad0194c0395677ccfcb0a
 - type: file
-  dest: .m2/repository/org/codehaus/plexus/plexus-java/1.5.2
-  url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-java/1.5.2/plexus-java-1.5.2.pom
-  sha256: 9617b619010dbb95c237e35bff7ee1d336cbcfd9ff5c229a935a9e3587ff0c37
+  dest: .m2/repository/org/codehaus/plexus/plexus-utils/3.6.0
+  url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/3.6.0/plexus-utils-3.6.0.jar
+  sha256: 27ef130e32c236090e408fb5498d94cb9ea26d14070fb1c8985d607b62d098d1
 - type: file
-  dest: .m2/repository/org/codehaus/plexus/plexus-languages/1.5.0
-  url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-languages/1.5.0/plexus-languages-1.5.0.pom
-  sha256: f025e018dc90408b5d9f611c63c755b2f18ba0387ac171067d8c5157657b1b82
-- type: file
-  dest: .m2/repository/org/codehaus/plexus/plexus-languages/1.5.2
-  url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-languages/1.5.2/plexus-languages-1.5.2.pom
-  sha256: 9e7d29fc65089d69e75b559efaa5db8117dab3c579d0ef19759776d5643a492b
-- type: file
-  dest: .m2/repository/org/codehaus/plexus/plexus-utils/4.0.0
-  url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/4.0.0/plexus-utils-4.0.0.jar
-  sha256: 270cd703b48c6e5c8c691f1875f22d62d22cfe072c73ae2f5814d83d68c1da0b
-- type: file
-  dest: .m2/repository/org/codehaus/plexus/plexus-utils/4.0.0
-  url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/4.0.0/plexus-utils-4.0.0.pom
-  sha256: a44c5479426dea0e7bfffd2ec3adf49c68515019788965c4d231fc3f04da4129
+  dest: .m2/repository/org/codehaus/plexus/plexus-utils/3.6.0
+  url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/3.6.0/plexus-utils-3.6.0.pom
+  sha256: 6138300481471c7fe6aeb115f912961f886e1a46ee9c2bd2841b65184824da28
 - type: file
   dest: .m2/repository/org/codehaus/plexus/plexus-utils/4.0.2
   url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/4.0.2/plexus-utils-4.0.2.jar
@@ -851,13 +728,13 @@
   url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/4.0.2/plexus-utils-4.0.2.pom
   sha256: 5151c13bdd7cc3a5569583a7f4267392f013ffd3115eab8db5f86de420a366af
 - type: file
-  dest: .m2/repository/org/codehaus/plexus/plexus-xml/3.0.0
-  url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-xml/3.0.0/plexus-xml-3.0.0.jar
-  sha256: d2622dc9339b16f5b8c9cad2add440e965831d0e16f19ae1de24e1202b0de536
+  dest: .m2/repository/org/codehaus/plexus/plexus-utils/4.0.3
+  url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/4.0.3/plexus-utils-4.0.3.jar
+  sha256: 421ff6ed146c53a9d4eaade8f629b52b12af7187101f1bd06c2c64e904019f3c
 - type: file
-  dest: .m2/repository/org/codehaus/plexus/plexus-xml/3.0.0
-  url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-xml/3.0.0/plexus-xml-3.0.0.pom
-  sha256: c07d67161cdf7f8fdce4cd921be5d3cccb9e2c259105ca1afeb772cbcb0cbec5
+  dest: .m2/repository/org/codehaus/plexus/plexus-utils/4.0.3
+  url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/4.0.3/plexus-utils-4.0.3.pom
+  sha256: 35736658f3fe1efa395086c91df2592664fafa24c3f2608fdaba1136d17fd360
 - type: file
   dest: .m2/repository/org/codehaus/plexus/plexus-xml/3.0.1
   url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-xml/3.0.1/plexus-xml-3.0.1.jar
@@ -867,33 +744,21 @@
   url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-xml/3.0.1/plexus-xml-3.0.1.pom
   sha256: 3242ddc20873f71b381c333b22afb9cf3596d6a63b6683036a16bd51bc8721a4
 - type: file
-  dest: .m2/repository/org/codehaus/plexus/plexus/5.1
-  url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/5.1/plexus-5.1.pom
-  sha256: a343e44ff5796aed0ea60be11454c935ce20ab1c5f164acc8da574482dcbc7e9
-- type: file
-  dest: .m2/repository/org/codehaus/plexus/plexus/10
-  url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/10/plexus-10.pom
-  sha256: bba9c521064b9ca132ce97cc1cc7eb4afc2dbe32bc88cb872c88e99f6162301f
-- type: file
   dest: .m2/repository/org/codehaus/plexus/plexus/13
   url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/13/plexus-13.pom
   sha256: 575945dc08966c66eb03d5bae9135bd22ca3920a1865bb99d3ecd93bef55abd3
-- type: file
-  dest: .m2/repository/org/codehaus/plexus/plexus/14
-  url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/14/plexus-14.pom
-  sha256: b1a3417f1e63f089aec314043592568a01ba29c5024963c40f5477b21d4d4cd8
 - type: file
   dest: .m2/repository/org/codehaus/plexus/plexus/16
   url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/16/plexus-16.pom
   sha256: 68d4eed65a3dbbc342ed80dd138fbe9c67cb7fb4c2abc4f5201cdb5b9f645868
 - type: file
-  dest: .m2/repository/org/codehaus/plexus/plexus/17
-  url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/17/plexus-17.pom
-  sha256: 91526ee66327c7f50fbb25bd41bfcb916e284414b868e31d50a23004bd7deea7
-- type: file
   dest: .m2/repository/org/codehaus/plexus/plexus/18
   url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/18/plexus-18.pom
   sha256: b43ee89c8890b9e5bc48d079fcb4c44f082b5139253356dc455806a33c3dd8fd
+- type: file
+  dest: .m2/repository/org/codehaus/plexus/plexus/19
+  url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/19/plexus-19.pom
+  sha256: 8d3e51c3902fd7596e548eab121ebf6b0d4aa73857077f26a24fc86f9b8455b4
 - type: file
   dest: .m2/repository/org/codehaus/plexus/plexus/20
   url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/20/plexus-20.pom
@@ -911,13 +776,25 @@
   url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/25/plexus-25.pom
   sha256: faa7947c2020967ad0c92b259ee9fa361d05e90cd036d17c37098bb1edaea3a3
 - type: file
-  dest: .m2/repository/org/iq80/snappy/snappy/0.4
-  url: https://repo.maven.apache.org/maven2/org/iq80/snappy/snappy/0.4/snappy-0.4.jar
-  sha256: 46a0c87d504ce9d6063e1ff6e4d20738feb49d8abf85b5071a7d18df4f11bac9
+  dest: .m2/repository/org/codehaus/plexus/plexus/27
+  url: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/27/plexus-27.pom
+  sha256: dbc7d80d79d3760fed777bea9e41b1c0a370442ea8ecf930d04a6a5620d36b6e
 - type: file
-  dest: .m2/repository/org/iq80/snappy/snappy/0.4
-  url: https://repo.maven.apache.org/maven2/org/iq80/snappy/snappy/0.4/snappy-0.4.pom
-  sha256: a709ce17111e4149d9b79a5295644e0cd5a8355aec4b2ef4c0436aba7b25d08a
+  dest: .m2/repository/org/eclipse/jetty/jetty-bom/12.1.13
+  url: https://repo.maven.apache.org/maven2/org/eclipse/jetty/jetty-bom/12.1.13/jetty-bom-12.1.13.pom
+  sha256: 7ace21d11ae572bf8053ba5b200c6b19d0db661db304cb006510f078e4102658
+- type: file
+  dest: .m2/repository/org/eclipse/sisu/org.eclipse.sisu.plexus/0.9.0.M4
+  url: https://repo.maven.apache.org/maven2/org/eclipse/sisu/org.eclipse.sisu.plexus/0.9.0.M4/org.eclipse.sisu.plexus-0.9.0.M4.jar
+  sha256: b90579bc652eac7331436e0a25533fce14130b9c6e015f2dd3a3d4bb07e942b7
+- type: file
+  dest: .m2/repository/org/eclipse/sisu/org.eclipse.sisu.plexus/0.9.0.M4
+  url: https://repo.maven.apache.org/maven2/org/eclipse/sisu/org.eclipse.sisu.plexus/0.9.0.M4/org.eclipse.sisu.plexus-0.9.0.M4.pom
+  sha256: 90b4be7a71c979d0c4dea20c20a28eb9e76a29df68ab9018cf011019a3e4f562
+- type: file
+  dest: .m2/repository/org/eclipse/sisu/sisu-inject/0.9.0.M4
+  url: https://repo.maven.apache.org/maven2/org/eclipse/sisu/sisu-inject/0.9.0.M4/sisu-inject-0.9.0.M4.pom
+  sha256: 0c829c9641ccac870d7d7ff012cbbad8447e912eb9a26d0d7283f09cba44c0d9
 - type: file
   dest: .m2/repository/org/junit/junit-bom/5.7.2
   url: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.7.2/junit-bom-5.7.2.pom
@@ -926,10 +803,6 @@
   dest: .m2/repository/org/junit/junit-bom/5.8.0-M1
   url: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.8.0-M1/junit-bom-5.8.0-M1.pom
   sha256: 77144432ffc68bd98a790ab1069619d91032cfc0e4e13c08163aa03da36fd6e2
-- type: file
-  dest: .m2/repository/org/junit/junit-bom/5.9.1
-  url: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.9.1/junit-bom-5.9.1.pom
-  sha256: b163c1cfc8fc1fd58b457a00d586c04c46e986d75904e9ca54c03a97d65b496c
 - type: file
   dest: .m2/repository/org/junit/junit-bom/5.9.3
   url: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.9.3/junit-bom-5.9.3.pom
@@ -951,9 +824,9 @@
   url: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.10.3/junit-bom-5.10.3.pom
   sha256: 10937d44c425984cb8739225d34712e1a3145641ca93ac3f7ef186fa25f6babc
 - type: file
-  dest: .m2/repository/org/junit/junit-bom/5.11.0-M2
-  url: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.11.0-M2/junit-bom-5.11.0-M2.pom
-  sha256: 4a3ffc4a4edcfec2cb5d619922706a9407161798571939f854dfda73e4e17cc8
+  dest: .m2/repository/org/junit/junit-bom/5.11.1
+  url: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.11.1/junit-bom-5.11.1.pom
+  sha256: c72124a9c9a79910c1858766b72c350e1a39244cbfb4b076348fbfe078281965
 - type: file
   dest: .m2/repository/org/junit/junit-bom/5.11.4
   url: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.11.4/junit-bom-5.11.4.pom
@@ -962,6 +835,10 @@
   dest: .m2/repository/org/junit/junit-bom/5.12.1
   url: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.12.1/junit-bom-5.12.1.pom
   sha256: 7c826bc72beddc817dad9263027f9012a0f55a377d38df89c42932a2501c2bf0
+- type: file
+  dest: .m2/repository/org/junit/junit-bom/5.12.2
+  url: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.12.2/junit-bom-5.12.2.pom
+  sha256: cef80fec86454f6806bfb0df24669b5c6f32e2cb728539ea859f47dfdc9bbc17
 - type: file
   dest: .m2/repository/org/junit/junit-bom/5.13.1
   url: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.13.1/junit-bom-5.13.1.pom
@@ -979,21 +856,21 @@
   url: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.14.2/junit-bom-5.14.2.pom
   sha256: ed2dcc7855bd460bccc93a1bf0c962e63b566ff7d8f1ded0f1f2593ba8183aaf
 - type: file
-  dest: .m2/repository/org/ow2/asm/asm/9.8
-  url: https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.8/asm-9.8.jar
-  sha256: 876eab6a83daecad5ca67eb9fcabb063c97b5aeb8cf1fca7a989ecde17522051
+  dest: .m2/repository/org/junit/junit-bom/5.14.4
+  url: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.14.4/junit-bom-5.14.4.pom
+  sha256: 5706e8f29a0a07f56efbbea4a0670793414194bb8d24d8143ba1e787a2f32856
 - type: file
-  dest: .m2/repository/org/ow2/asm/asm/9.8
-  url: https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.8/asm-9.8.pom
-  sha256: c1367c3bb383d7619e7f797e38df7513885f2eef04ae7b5908f68222657b5baa
+  dest: .m2/repository/org/mockito/mockito-bom/4.11.0
+  url: https://repo.maven.apache.org/maven2/org/mockito/mockito-bom/4.11.0/mockito-bom-4.11.0.pom
+  sha256: d8531a746c988f7f68ed5f188cdea945006aea993ec5df9e524e0d27d61491da
 - type: file
-  dest: .m2/repository/org/ow2/asm/asm/9.9.1
-  url: https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.9.1/asm-9.9.1.jar
-  sha256: 6f3828a215c920059a5efa2fb55c233d6c54ec5cadca99ce1b1bdd10077c7ddd
+  dest: .m2/repository/org/ow2/asm/asm/9.10.1
+  url: https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.10.1/asm-9.10.1.jar
+  sha256: ed825d10ab1399c8c0cb669e688cf0c8c82629b4c8399b58352b68e92ca10fcb
 - type: file
-  dest: .m2/repository/org/ow2/asm/asm/9.9.1
-  url: https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.9.1/asm-9.9.1.pom
-  sha256: aca68dee9ba2f6cd90ffde728efdc7e3ebfcf59f3f41fbfe248d2d01d5b866af
+  dest: .m2/repository/org/ow2/asm/asm/9.10.1
+  url: https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.10.1/asm-9.10.1.pom
+  sha256: e1b1c3832ca3ac0a9e563c405f4c760118b5556a4920daee14058886197e094d
 - type: file
   dest: .m2/repository/org/ow2/ow2/1.5.1
   url: https://repo.maven.apache.org/maven2/org/ow2/ow2/1.5.1/ow2-1.5.1.pom
@@ -1043,10 +920,6 @@
   url: https://repo.maven.apache.org/maven2/org/sonatype/forge/forge-parent/5/forge-parent-5.pom
   sha256: e56188aa8ce51278006aa90bc7e0f304a81e2f1219f462e7d21f262535cd2795
 - type: file
-  dest: .m2/repository/org/sonatype/oss/oss-parent/9
-  url: https://repo.maven.apache.org/maven2/org/sonatype/oss/oss-parent/9/oss-parent-9.pom
-  sha256: fb40265f982548212ff82e362e59732b2187ec6f0d80182885c14ef1f982827a
-- type: file
   dest: .m2/repository/org/sonatype/plexus/plexus-build-api/0.0.7
   url: https://repo.maven.apache.org/maven2/org/sonatype/plexus/plexus-build-api/0.0.7/plexus-build-api-0.0.7.jar
   sha256: 934171640fbd3d2495c50b79b0d9adb11e2c83e65bad157df8fe34bcac0ff798
@@ -1059,14 +932,6 @@
   url: https://repo.maven.apache.org/maven2/org/sonatype/spice/spice-parent/15/spice-parent-15.pom
   sha256: 13d15ddfe9946b8427bb7b4b081ab63962285eed0bf6fa5142aea25a46e15814
 - type: file
-  dest: .m2/repository/org/tukaani/xz/1.9
-  url: https://repo.maven.apache.org/maven2/org/tukaani/xz/1.9/xz-1.9.jar
-  sha256: 211b306cfc44f8f96df3a0a3ddaf75ba8c5289eed77d60d72f889bb855f535e5
-- type: file
-  dest: .m2/repository/org/tukaani/xz/1.9
-  url: https://repo.maven.apache.org/maven2/org/tukaani/xz/1.9/xz-1.9.pom
-  sha256: 093be1b03331bce2932d6825c37e98272d7621e6a9e9fb93289a002518b8dd5a
-- type: file
   dest: .m2/repository/org/tukaani/xz/1.10
   url: https://repo.maven.apache.org/maven2/org/tukaani/xz/1.10/xz-1.10.jar
   sha256: 95c63c1a55b22dd6453890a419cc1a640f790bbf7d8ae82db1e30aefefb08888
@@ -1075,6 +940,14 @@
   url: https://repo.maven.apache.org/maven2/org/tukaani/xz/1.10/xz-1.10.pom
   sha256: ef608b83c3bb6c8e3e6b3beaa38842ba15963b46495e4af91b0746c8b750f3b9
 - type: file
+  dest: .m2/repository/org/tukaani/xz/1.12
+  url: https://repo.maven.apache.org/maven2/org/tukaani/xz/1.12/xz-1.12.jar
+  sha256: 3e158a87bd73d8afb4b6e8239c013b7d049c48563f45860ce99cd2e448cf4a6b
+- type: file
+  dest: .m2/repository/org/tukaani/xz/1.12
+  url: https://repo.maven.apache.org/maven2/org/tukaani/xz/1.12/xz-1.12.pom
+  sha256: 937b44d869c059c39f07ae194d8cd6219f5aebf2200ef9707f0b50b7837da281
+- type: file
   dest: .m2/repository/org/xerial/sqlite-jdbc/3.43.0.0
   url: https://repo.maven.apache.org/maven2/org/xerial/sqlite-jdbc/3.43.0.0/sqlite-jdbc-3.43.0.0.jar
   sha256: 50524b16b649fb03f81df6e61dec69911b8849e6943c61b85faa24e49bfd98fc
@@ -1082,6 +955,11 @@
   dest: .m2/repository/org/xerial/sqlite-jdbc/3.43.0.0
   url: https://repo.maven.apache.org/maven2/org/xerial/sqlite-jdbc/3.43.0.0/sqlite-jdbc-3.43.0.0.pom
   sha256: 227ebdb30c680d88a5931106e94b54f8db3535c847d79a1d822d8ac6e081d2f4
+- type: file
+  dest: .m2/repository/xuggle/xuggle-xuggler-server-all/5.7.0-SNAPSHOT
+  dest-filename: maven-metadata-olivier-ayache-xuggler.xml
+  url: https://dl.cloudsmith.io/public/olivier-ayache/xuggler/maven/xuggle/xuggle-xuggler-server-all/5.7.0-SNAPSHOT/maven-metadata.xml
+  sha256: 7f76e407a426f809367c7e001d7eff6a7cfdb565b9be65064bd54d34db1b4e97
 - type: file
   dest: .m2/repository/xuggle/xuggle-xuggler-server-all/5.7.0-SNAPSHOT
   url: https://dl.cloudsmith.io/public/olivier-ayache/xuggler/maven/xuggle/xuggle-xuggler-server-all/5.7.0-SNAPSHOT/xuggle-xuggler-server-all-5.7.0-20210422.000415-2.jar

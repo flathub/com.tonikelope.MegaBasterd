@@ -25,9 +25,11 @@ Then, run these commands to finally generate the `maven-dependencies.yaml` file:
 
 ```bash
 MAVEN_REPO="$PWD/.flatpak-builder/build/megabasterd/.m2/repository"
-find $MAVEN_REPO \( -iname '*.jar' -o -iname '*.pom' \) -printf '%P\n' | sort -V | xargs -rI '{}' bash -c "echo -e \"- type: file\n  dest: .m2/repository/\$(dirname {})\n  url: https://repo.maven.apache.org/maven2/{}\n  sha256: \$(sha256sum \"$MAVEN_REPO/{}\" | cut -c 1-64)\"" > maven-dependencies.yaml
+find $MAVEN_REPO \( -iname '*.jar' -o -iname '*.pom' -o -iname 'maven-metadata*.xml' \) -printf '%P\n' | sort -V | xargs -rI '{}' bash -c "echo -e \"- type: file\n  dest: .m2/repository/\$(dirname {})\n  url: https://repo.maven.apache.org/maven2/{}\n  sha256: \$(sha256sum \"$MAVEN_REPO/{}\" | cut -c 1-64)\"" > maven-dependencies.yaml
 # Workaround: The xuggle-xuggler-server-all dependency is on another repository (check upstream's "pom.xml" for reference)
 sed -i 's#repo\.maven\.apache\.org/maven2/xuggle#dl.cloudsmith.io/public/olivier-ayache/xuggler/maven/xuggle#g' maven-dependencies.yaml
+# Ugly fixup of Maven's metadata files
+sed -i -E 's#^([[:space:]]*)url: (.*/)(maven-metadata-[^.]+\.xml)$#\1dest-filename: \3\n\1url: \2maven-metadata.xml#' maven-dependencies.yaml
 ```
 
 To test if this generated file actually works, first *revert* the changes you did to the manifest file in the previous steps.
